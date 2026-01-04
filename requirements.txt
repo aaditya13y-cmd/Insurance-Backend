@@ -2,9 +2,11 @@ fastapi==0.109.0          # Our web framework
 uvicorn[standard]==0.27.0 # Server to run FastAPI
 sqlalchemy==2.0.25        # ORM - talks to database
 psycopg2-binary==2.9.9    # PostgreSQL driver
-python-jose[cryptography]==3.3.0  # For JWT tokens
-passlib[bcrypt]==1.7.4    # Password hashing
+python-jose[cryptography]==3.3.0  # For JWT tokens   # Password hashing
 pydantic==2.5.3           # Data validation
 pydantic-settings==2.1.0  # Settings management
 python-multipart==0.0.6   # File uploads
 python-dotenv==1.0.0      # Load .env file
+email-validator
+passlib[bcrypt]==1.7.4
+bcrypt==3.2.2
